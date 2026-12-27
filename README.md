@@ -45,14 +45,13 @@ Building fast, lightweight, offline-first web tools & interactive business apps.
 </p>
 
 ---
-
 ## Featured Projects | المشاريع التطبيقية
 
 | # | Project | Description | Status / Live |
 |---|---|---|---|
 | 1 | **[PDF Invoice & Quote Generator](https://github.com/akram-alhabashi/invoice-generator)** | Printable A4 invoice and quote builder with LocalStorage & JSON backups | **[Live Demo](https://invoice-generator-delta-pink.vercel.app)** |
 | 2 | **[WhatsApp Cart Store](https://github.com/akram-alhabashi/whatsapp-store)** | Mobile-first product catalog with cart and formatted WhatsApp order checkout | **[Live Demo](https://whatsapp-store-delta.vercel.app)** |
-| 3 | **Offline-First Management System** | Full CRUD lightweight system with search, filters, and JSON/CSV backups | Starting Next |
+| 3 | **[Institute Student Manager](https://github.com/akram-alhabashi/institute-manager)** | Full CRUD student & fee tracker with KPIs, backup reminders, and Excel CSV / JSON export | **[Live Demo](https://institute-manager-ashen.vercel.app)** |
 
 ---
 
