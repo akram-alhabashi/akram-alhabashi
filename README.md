@@ -45,14 +45,14 @@ Building fast, lightweight, offline-first web tools & interactive business apps.
 </p>
 
 ---
+## Featured Projects | المشاريع التطبيقية
 
-## Upcoming Projects | المشاريع القادمة
-
-| # | Project | Description | Status |
+| # | Project | Description | Status / Live |
 |---|---|---|---|
-| 1 | **PDF Invoice & Quote Generator** | Printable, customizable invoice and quote builder for small businesses | Starting Next |
-| 2 | **WhatsApp Cart Store** | Mobile-first product catalog with cart and formatted WhatsApp order checkout | Planned |
+| 1 | **[PDF Invoice & Quote Generator](https://github.com/akram-alhabashi/invoice-generator)** | Printable A4 invoice and quote builder with LocalStorage & JSON backups | **[Live Demo](https://invoice-generator-delta-pink.vercel.app)** |
+| 2 | **WhatsApp Cart Store** | Mobile-first product catalog with cart and formatted WhatsApp order checkout | Starting Next |
 | 3 | **Offline-First Management System** | Full CRUD lightweight system with search, filters, and JSON/CSV backups | Planned |
+
 
 ---
 
